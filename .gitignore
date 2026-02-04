@@ -1,0 +1,2 @@
+# Ignore local environment files (if you use them)
+.env
